@@ -26,7 +26,7 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-//how can i call a suspend fun
+//how can I call a suspend fun
 // use side effect
 @Preview
 @Composable
@@ -41,7 +41,7 @@ fun MyLaunchedEffect() {
         }
     }
 
-    Column() {
+    Column {
         Button(onClick = {
             isLoading.value = true
         }) { Text("Fetch Data")
@@ -50,7 +50,7 @@ fun MyLaunchedEffect() {
         if (isLoading.value) {
             CircularProgressIndicator()
         } else {
-            LazyColumn() {
+            LazyColumn {
                 items(data.value.size) { index ->
                     Text(text = data.value[index])
                 }
@@ -67,13 +67,13 @@ fun RememberCoroutineScopeFunction() {
     val data = remember { mutableStateOf(listOf<String>())}
 
 
-    Column() {
+    Column {
         Button(onClick = {
             scope.launch(Dispatchers.IO) {
                 callStripeApi()
                 withContext(Dispatchers.Main) {
                     //updateUI
-                    //lkajsdflkj
+
                 }
             }
 
@@ -83,7 +83,7 @@ fun RememberCoroutineScopeFunction() {
         if (isLoading.value) {
             CircularProgressIndicator()
         } else {
-            LazyColumn() {
+            LazyColumn {
                 items(data.value.size) { index ->
                     Text(text = data.value[index])
                 }
