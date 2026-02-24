@@ -76,7 +76,7 @@ fun RememberCoroutineScopeFunction() {
                     //lkajsdflkj
                 }
             }
-            scope.launch { isLoading.value = true }
+
         }) { Text("Fetch Data")
 
         }
