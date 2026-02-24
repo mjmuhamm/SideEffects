@@ -146,6 +146,7 @@ fun CheckEmailValidation(){
         }
 
         Text("Valid: $isValidEmail")
+        
     }
 
 
