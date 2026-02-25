@@ -70,7 +70,7 @@ fun RememberCoroutineScopeFunction() {
     Column {
         Button(onClick = {
             scope.launch(Dispatchers.IO) {
-                callStripeApi()
+//                callStripeApi()
                 withContext(Dispatchers.Main) {
                     //updateUI
 
@@ -97,9 +97,9 @@ private suspend fun fetchData(): List<String>{
     return listOf("Apple", "Banana", "Oranges")
 }
 
-private suspend fun callStripeApi() {
-
-}
+//private suspend fun callStripeApi() {
+//
+//}
 
 
 
